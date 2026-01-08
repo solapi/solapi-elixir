@@ -1,0 +1,9 @@
+# CODEOWNERS - Require maintainer approval for security-sensitive files
+# See: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# GitHub Actions workflows - require review to prevent workflow injection attacks
+/.github/ @solapi/maintainers
+
+# Core configuration files
+mix.exs @solapi/maintainers
+/config/ @solapi/maintainers
