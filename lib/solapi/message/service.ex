@@ -89,6 +89,8 @@ defmodule Solapi.Message.Service do
     |> maybe_add("kakaoOptions", get_field(message, :kakao_options, "kakaoOptions"))
     |> maybe_add("rcsOptions", get_field(message, :rcs_options, "rcsOptions"))
     |> maybe_add("customFields", get_field(message, :custom_fields, "customFields"))
+    |> maybe_add("faxOptions", get_field(message, :fax_options, "faxOptions"))
+    |> maybe_add("voiceOptions", get_field(message, :voice_options, "voiceOptions"))
   end
 
   defp get_field(message, atom_key, string_key) do
